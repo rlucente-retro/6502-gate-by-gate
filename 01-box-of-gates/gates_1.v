@@ -19,6 +19,4 @@ module top (
     // so we invert all six before sending them out.
     assign led = ~gate;
     assign led_ext = gate;
-    assign led_ext[6] = 0;
-    assign led_ext[7] = 0;
 endmodule
